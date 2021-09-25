@@ -45,8 +45,8 @@ Adds an animation `name` to the Lua Sprite using the tag `tag` with the specifie
 * `tag` - Lua Sprite tag
 * `name` - Animation to be added's name
 * `prefix` - Animation name on the .xml file
-* `indices` - What frames the animation should use, must be separated with a comma. Example: 1, 2, 3, 4, 5, 3, 4, 5
-* `framerate` - Optional value, how many frames per second does the animation have, Default value is 24
+* `indices` - What frames the animation should use, must be separated with a comma. Example: `1, 2, 3, 4, 5, 3, 4, 5`
+* `framerate` - Optional value, how many frames per second does the animation have, Default value is `24`
 
 ### luaSpritePlayAnimation(tag:String, name:String, forced:Bool = false)
 Plays animation `name` on the Lua Sprite with the tag `tag`.
