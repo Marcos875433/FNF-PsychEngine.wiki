@@ -53,7 +53,7 @@ Plays animation `name` on the Lua Sprite with the tag `tag`.
 
 * `tag` - Lua Sprite tag
 * `name` - Animation name to play
-* `forced` - If true, the animation will reset if the current animation is the same as the one you're trying to play. Default value is false
+* `forced` - If true, the animation will reset if the current animation is the same as the one you're trying to play. Default value is `false`
 _________________________
 
 # Other Functions
