@@ -1,7 +1,7 @@
 ## Lua/Unique variables
 ### Note: Those two are the only variables that can be changed by using `= true` or `= false` for now, you will have to use [setProperty()]() if you want to change it
 * `luaDebugMode` - Enables debug mode, use `luaDebugMode = true` to enable it. Default value: `false`
-`luaDeprecatedWarnings` - Tells you if a function/variable is deprecated (shouldn't be used anymore), only works when Debug mode is on, use `luaDeprecatedWarnings = false` to disable it. Default value: `true`
+* `luaDeprecatedWarnings` - Tells you if a function/variable is deprecated (shouldn't be used anymore), only works when Debug mode is on, use `luaDeprecatedWarnings = false` to disable it. Default value: `true`
 _________________________
 ## Song/Week Variables
 * `curBpm` - Current BPM of the Song, shortcut to getPropertyClass('Conductor', 'bpm')
