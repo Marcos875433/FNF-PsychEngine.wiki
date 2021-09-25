@@ -14,6 +14,7 @@ NOTE 2: `onNextDialogue(line)` callback is called for every dialogue line passed
 Starts a Video Cutscene
 
 * `videoFile` - File name of your video, it must be inside `mods/videos/`
+
 Example: If you wanted to start the `video mods/videos/ughCutscene.mp4`, you'd have to use `startVideo('ughCutscene')`
 
 ## startCountdown()
