@@ -1,6 +1,7 @@
 # Creating/Adding/Removing a Lua Sprite
 ### makeLuaSprite(tag:String, image:String, x:Float, y:Float)
-Spawns a Lua Sprite with no animations using the tag tag, it will be using the image image.png, and will be spawned on position x, `y`` If you want to make a Black screen with no texture, leave` image` field empty and use (luaSpriteMakeGraphic)[]
+Spawns a Lua Sprite with no animations using the tag `tag`, it will be using the image `image`.png, and will be spawned on position `x`, `y`
+If you want to make a Black screen with no texture, leave `image` field empty and use (luaSpriteMakeGraphic)[]
 
 If another Lua Sprite that exists is already using the tag `tag`, it will be removed.
 
@@ -24,15 +25,12 @@ Adds a Lua Sprite with the specified tag, either in front or behind the characte
 
 ### removeLuaSprite(tag:String, destroy:Bool = false)
 Removes a Lua Sprite with the specified tag
-
 * `tag` - The Lua Sprite's tag
 * `destroy` - Specifies if you don't want to use the sprite anymore (Set to `false` if you want to re-add it later)
-_________________________
-
+____________________
 # Animation Functions
 ### luaSpriteAddAnimationByPrefix(tag:String, name:String, prefix:String, framerate:Int = 24, loop:Bool = true)
 Adds an animation `name` to the Lua Sprite using the tag `tag`, it will also overwrite another animation using the same name.
-
 * `tag` - Lua Sprite tag
 * `name` - Animation to be added's name
 * `prefix` - Animation name on the .xml file
@@ -41,7 +39,6 @@ Adds an animation `name` to the Lua Sprite using the tag `tag`, it will also ove
 
 ### luaSpriteAddAnimationByIndices(tag:String, name:String, prefix:String, indices:String, framerate:Int = 24)
 Adds an animation `name` to the Lua Sprite using the tag `tag` with the specified indices on `indices`, it will also overwrite another animation using the same name.
-
 * `tag` - Lua Sprite tag
 * `name` - Animation to be added's name
 * `prefix` - Animation name on the .xml file
@@ -54,8 +51,8 @@ Plays animation `name` on the Lua Sprite with the tag `tag`.
 * `tag` - Lua Sprite tag
 * `name` - Animation name to play
 * `forced` - If true, the animation will reset if the current animation is the same as the one you're trying to play. Default value is `false`
-_________________________
 
+____________________
 # Other Functions
 ### setLuaSpriteScrollFactor(tag:String, scrollX:Float, scrollY:Float)
 How much the Lua Sprite moves along with the camera.
